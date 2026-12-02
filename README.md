@@ -16,6 +16,14 @@ It's free and in public beta. Screenshots and a short video are coming in a late
 
 ## Install
 
+With [Homebrew](https://brew.sh):
+
+```sh
+brew install --cask bioinfo/meridian/meridian
+```
+
+Or download it yourself:
+
 1. Download the DMG from the [latest release](https://github.com/BioInfo/meridian-releases/releases/latest).
 2. Open it and drag Meridian to Applications.
 3. Open Meridian from Applications.
@@ -90,7 +98,7 @@ Finder tags, iCloud Drive and other cloud folders, network shares (SMB, NFS, Web
 
 ## Updates
 
-Meridian checks this repo for new versions and asks before it installs one. You can also choose Check for Updates in the Meridian menu. Updates are signed, and Meridian checks the signature before it installs.
+Meridian checks this repo for new versions and asks before it installs one. You can also choose Check for Updates in the Meridian menu. Updates are signed, and Meridian checks the signature before it installs. If you installed with Homebrew, let Meridian do its own updates: `brew upgrade` skips apps that update themselves.
 
 ## AI keys and privacy
 

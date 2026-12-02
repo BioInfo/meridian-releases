@@ -4,6 +4,14 @@
 
 ## Install
 
+With [Homebrew](https://brew.sh):
+
+```sh
+brew install --cask bioinfo/meridian/meridian
+```
+
+Or download it yourself:
+
 1. Download the DMG from the [latest release](https://github.com/BioInfo/meridian-releases/releases/latest).
 2. Open it and drag Meridian to Applications.
 3. Open Meridian from Applications.
