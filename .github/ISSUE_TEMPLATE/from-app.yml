@@ -1,0 +1,26 @@
+name: Report from Meridian
+description: A problem report opened from Report a Problem in the app.
+labels: ["from-app"]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What I expected
+  - type: input
+    id: version
+    attributes:
+      label: Meridian version
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Mac and macOS
+      description: Filled in by the app.
+  - type: markdown
+    attributes:
+      value: Drag in the zip that Report a Problem saved.
