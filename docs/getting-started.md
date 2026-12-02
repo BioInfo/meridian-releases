@@ -7,7 +7,7 @@
 With [Homebrew](https://brew.sh):
 
 ```sh
-brew install --cask bioinfo/meridian/meridian
+brew install --cask bioinfo/tap/meridian
 ```
 
 Or download it yourself:
