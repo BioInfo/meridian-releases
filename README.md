@@ -4,10 +4,11 @@
 
 Meridian is a file manager for the Mac with tabs, two panes, and list, icon, column and gallery views. It opens Markdown files as notes with wikilinks and backlinks, so an Obsidian vault is just another folder. It has an AI panel that works with your own key or Apple's on-device model, and by default it asks before it changes your files. Copies, moves, renames and trashes can be undone, and Meridian asks first before it deletes or replaces anything for good.
 
-It's free and in public beta.
+It's free and in public beta. Website and a one-minute video: [meridianfiles.app](https://meridianfiles.app).
 
 <p align="center">
   <a href="https://github.com/BioInfo/meridian-releases/releases/latest"><b>Download Meridian</b></a>
+  &nbsp;·&nbsp; <a href="https://meridianfiles.app">Website</a>
   &nbsp;·&nbsp; <a href="#walkthrough">Walkthrough</a>
   &nbsp;·&nbsp; <a href="docs/getting-started.md">Docs</a>
   &nbsp;·&nbsp; <a href="docs/keyboard-shortcuts.md">Keyboard shortcuts</a>
