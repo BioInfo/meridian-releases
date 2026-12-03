@@ -18,11 +18,21 @@ Open Settings > AI Keys. The choices are:
 
 Keys are stored in the macOS Keychain and nowhere else. The pane has a button to test each key. The on-device model needs Apple Intelligence turned on. It can list folders, read files, rename, move and make folders. The cloud providers can do more.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../media/stills/settings-ai-keys-dark.png">
+  <img alt="Settings, AI Keys pane" src="../media/stills/settings-ai-keys-light.png">
+</picture>
+
 ## Ask about the selection
 
 Select some files and press Shift-Command-A. Type a question, like "Which of these are invoices?" Each step the AI takes shows as it happens, so you can see what it read.
 
 To point at more files, type `@` and pick from the list, or drag files from Meridian or Finder onto the panel. Each one shows as a chip, and clicking a chip removes it. A folder gives the AI only a listing of what's in it.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../media/stills/ai-ask-dark.png">
+  <img alt="The AI panel with a question, the list step and the answer" src="../media/stills/ai-ask-light.png">
+</picture>
 
 ## What it can change
 
@@ -33,6 +43,11 @@ The AI can list folders, read files, search, select items and tag files. It can 
 - **Trash always asks**, whatever that setting says.
 - **Edits show as a diff.** Ask it to fix a typo or add a section and you see the change before it's written. It won't edit a note with unsaved changes, a file that changed since it read it, binary files or files over 1 MB.
 - **Undo works on the AI's changes** the same as on yours: the toast, Command-Z and Edit > Recent Operations.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../media/stills/crop-ai-plan-dark.png">
+  <img alt="An AI plan waiting for Apply" src="../media/stills/crop-ai-plan-light.png" width="560">
+</picture>
 
 ## Cost
 

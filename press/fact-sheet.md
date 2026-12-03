@@ -30,6 +30,6 @@ Finder tags, iCloud Drive and other cloud folders, SMB, NFS, WebDAV and read-onl
 
 ## Assets
 
-See [brand.md](brand.md). Screenshots in light and dark come later.
+See [brand.md](brand.md). Screenshots in light and dark are in [`media/stills`](../media/stills).
 
 © 2026 J&S Group, LLC

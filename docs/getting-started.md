@@ -30,6 +30,11 @@ The tour opens the first time you start Meridian. Escape skips it, and Help > We
 
 If Finder's sidebar has favorites, Meridian offers once to import them and shows you what it'll bring over first.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../media/stills/welcome-tour-dark.png">
+  <img alt="The first page of the Welcome Tour" src="../media/stills/welcome-tour-light.png" width="560">
+</picture>
+
 ## Practice folder
 
 Help > Create Sample Folder makes the same practice folder any time, so you can try rename, trash and undo without touching your own files.
@@ -44,7 +49,17 @@ Help > Create Sample Folder makes the same practice folder any time, so you can 
 
 Command-1 to Command-4 switch between list, icons, columns and gallery. Each folder keeps the view you chose. Columns shows every folder from the top down to this one.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../media/stills/views-gallery-dark.png">
+  <img alt="Gallery view on a folder of photos" src="../media/stills/views-gallery-light.png">
+</picture>
+
 Space opens Quick Look. Shift-Command-period shows hidden files, and that choice is kept per folder. In View > Columns you can add folder sizes, creation dates and a git column that marks changed files in a repository.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../media/stills/git-status-dark.png">
+  <img alt="The git column showing a modified and an untracked file" src="../media/stills/git-status-light.png">
+</picture>
 
 ## Tabs and two panes
 
@@ -52,6 +67,11 @@ Space opens Quick Look. Shift-Command-period shows hidden files, and that choice
 - Command-backslash shows a second pane. Tab switches between them, Command-U swaps their folders, and View > Panes > Stack Panes puts one above the other.
 - F5 copies the selection to the other pane, F6 moves it. Both run in the background, and Window > Transfers shows progress, with pause and resume.
 - Window > Save Workspace keeps a window's tabs, panes and folders under a name.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../media/stills/crop-tabs-dark.png">
+  <img alt="Three tabs: a project, notes and an inbox" src="../media/stills/crop-tabs-light.png" width="560">
+</picture>
 
 ## Undo
 

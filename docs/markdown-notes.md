@@ -10,6 +10,11 @@ Select a note and it renders in the preview. Switch between Read and Edit at the
 
 In Edit, Meridian checks spelling and grammar as you type. The word count, character count and reading time show beside Save. Select some text and the counts switch to the selection.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../media/stills/markdown-edit-dark.png">
+  <img alt="A note in Edit mode with the word count beside Save" src="../media/stills/markdown-edit-light.png">
+</picture>
+
 ## What the preview shows
 
 - **Callouts:** start a quote with `> [!tip]`, `> [!warning]` or another type.
@@ -18,6 +23,11 @@ In Edit, Meridian checks spelling and grammar as you type. The word count, chara
 - **Outline:** the Outline tab in the Inspector lists the note's headings.
 
 The preview doesn't load anything from the internet. Images come from your disk.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../media/stills/crop-note-dark.png">
+  <img alt="A rendered note with a callout, a Gantt chart and a task list" src="../media/stills/crop-note-light.png">
+</picture>
 
 ## Link notes
 
@@ -29,9 +39,19 @@ Rest the pointer on a link and the linked note opens in a popover, scrolled to t
 
 Option-Command-L shows the note's links in the Inspector: what it links to, and what links back to it. Under Backlinks, Unlinked Mentions lists notes that use this note's title, or one of its `aliases`, as plain text. Link turns one mention into a link, Link all does every mention in that note, and Undo reverses it.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../media/stills/crop-backlinks-dark.png">
+  <img alt="Links for a note: outgoing links, backlinks and an unlinked mention" src="../media/stills/crop-backlinks-light.png" width="560">
+</picture>
+
 ## Rename without breaking links
 
 Rename or move a note and Meridian updates the links that point to it in your other notes. Command-Z puts back the name and the links together. A change that would rewrite links in a lot of notes waits for you to approve a plan.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../media/stills/rename-fixes-links-dark.png">
+  <img alt="After a rename, the note that links to it shows the new name" src="../media/stills/rename-fixes-links-light.png">
+</picture>
 
 ## New notes and today's note
 
