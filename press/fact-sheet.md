@@ -4,7 +4,7 @@
 |---|---|
 | Name | Meridian |
 | One line | A file manager for the Mac, with Obsidian-style links and an AI panel. |
-| Version | 0.9.5, public beta |
+| Version | 0.9.6, public beta |
 | Price | Free |
 | Platform | macOS 27 or later, Apple silicon |
 | Publisher | J&S Group, LLC |
