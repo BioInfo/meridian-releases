@@ -1,8 +1,8 @@
 # Privacy
 
-Effective date: 2026-12-01, version 1.
+Effective date: 2026-12-23, version 2.
 
-Meridian is published by J&S Group, LLC ("we"). Below is what the app sends, where it goes and when, as of Meridian 0.9.4.
+Meridian is published by J&S Group, LLC ("we"). Below is what the app sends, where it goes and when, as of Meridian 1.0.0.
 
 ## The short version
 
@@ -16,7 +16,7 @@ Meridian has no account, no telemetry and no analytics. We don't run a server th
 - **On-device AI.** Goes to: Nowhere. Apple's on-device model runs on your Mac.
 - **Search by meaning.** Goes to: Nowhere. The index is built and searched on your Mac. The first time, macOS downloads Apple's language model once, through Apple.
 - **Report a Problem.** Goes to: Nowhere, until you send it. It saves a zip on your Mac. Meridian removes the keys, names and file names it can find, and shows you every file so you can check before you attach anything. Then it opens a new GitHub issue in your browser with the app version and a short summary filled in. Nothing is filed until you press Submit on GitHub. Issues on this repo are public.
-- **Network shares.** Goes to: The server you connect to. When you use Connect to Server or open a share.
+- **Network shares, S3 buckets and SFTP servers.** Goes to: The server you connect to. When you use Connect to Server, or open a share or a saved connection. While you have a folder on a server open, Meridian reads the notes in it in the background, for links and search by meaning. It reads them from that server and sends them nowhere else.
 - **Cloud folders.** Goes to: Your cloud provider's own app. Meridian opens iCloud Drive and other cloud folders the way Finder does. Downloading or freeing up a file asks the provider's app to do it.
 - **Plugin directory.** Goes to: The index address you set. Only if plugins are on and you set a plugin directory address in Settings. Meridian then reads that index at launch and when you browse plugins. There's no default address.
 - **MCP server.** Goes to: The app you connect it to. Only if you connect an assistant such as Claude Code, Claude Desktop, Codex or Cursor. It runs locally and answers that app's requests. What that app sends on to its own AI service is covered by its terms.
@@ -26,7 +26,8 @@ The Markdown preview loads nothing from the internet. Images in a note come from
 
 ## What stays on your Mac
 
-- **API keys** are stored only in the macOS Keychain.
+- **API keys** are stored only in the macOS Keychain. So are S3 secret keys and the server passwords you save.
+- **The search by meaning index** is kept on your Mac, in `~/Library/Application Support/Meridian/SemanticIndex`. It holds short passages from your notes, including notes on servers you open.
 - **AI chat history** is saved on your Mac as text: your messages and the AI's replies. Keys and the raw files the AI read aren't saved, but a reply can quote or describe them. You can turn history off or clear it in Settings > AI Keys.
 - **Note history** (earlier versions of notes you edit in Meridian) is kept for seven days in Meridian's own folder.
 - **Logs and crash reports** stay where macOS keeps them. Report a Problem reads them only when you ask.

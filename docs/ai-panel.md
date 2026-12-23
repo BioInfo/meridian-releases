@@ -1,6 +1,6 @@
 # The AI panel
 
-[README](../README.md) · [Getting started](getting-started.md) · [Keyboard shortcuts](keyboard-shortcuts.md) · **AI panel** · [Markdown notes](markdown-notes.md) · [FAQ](faq.md)
+[README](../README.md) · [Getting started](getting-started.md) · [Keyboard shortcuts](keyboard-shortcuts.md) · **AI panel** · [Markdown notes](markdown-notes.md) · [Servers](servers.md) · [FAQ](faq.md)
 
 The AI panel answers questions about the files you select and can tidy them for you. You pick the provider. By default it asks before it changes anything, and its changes go through the same undo as yours.
 

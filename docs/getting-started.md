@@ -1,6 +1,6 @@
 # Getting started
 
-[README](../README.md) · **Getting started** · [Keyboard shortcuts](keyboard-shortcuts.md) · [AI panel](ai-panel.md) · [Markdown notes](markdown-notes.md) · [FAQ](faq.md)
+[README](../README.md) · **Getting started** · [Keyboard shortcuts](keyboard-shortcuts.md) · [AI panel](ai-panel.md) · [Markdown notes](markdown-notes.md) · [Servers](servers.md) · [FAQ](faq.md)
 
 ## Install
 
@@ -28,7 +28,7 @@ The tour opens the first time you start Meridian. Escape skips it, and Help > We
 4. **Try it safely.** The tour makes a Tour folder with a few notes and text files. Rename one, trash one, and undo both.
 5. **Your AI, your key.** Where the AI panel is and where keys go.
 
-If Finder's sidebar has favorites, Meridian offers once to import them and shows you what it'll bring over first.
+If Finder's sidebar has favorites, Meridian offers once to import them and shows you what it'll bring over first. If you use Obsidian, it also offers to add your vaults. File > Add Obsidian Vaults to Favorites does that any time.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../media/stills/welcome-tour-dark.png">
@@ -43,7 +43,9 @@ Help > Create Sample Folder makes the same practice folder any time, so you can 
 
 - **Go to a folder by name:** Shift-Command-G, then type part of the name. Folders you visit most and most recently come first.
 - **Type a path:** Command-L.
+- **Open a note by name:** Option-Command-O, then type part of its name or one of its aliases. Files you opened lately are in there too, and Command-K finds notes as well as commands.
 - **Pin a folder to the sidebar:** select it and press Control-Command-T. With nothing selected it pins the folder you're in.
+- **Connect to a server:** Shift-Command-K. See [Servers](servers.md).
 
 ## Change how a folder looks
 
@@ -73,6 +75,10 @@ Space opens Quick Look. Shift-Command-period shows hidden files, and that choice
   <img alt="Three tabs: a project, notes and an inbox" src="../media/stills/crop-tabs-light.png" width="560">
 </picture>
 
+## Terminal
+
+Control-backtick, or View > Show Terminal, opens a terminal at the bottom of the window in the folder you're looking at. It runs your own shell. Hide it and the shell keeps running. It can start in any folder on your Mac, but not on an SFTP server or in an S3 bucket.
+
 ## Undo
 
 Copies, moves, renames and trashes can be undone with Command-Z, and the toast after each change has an Undo button. Edit > Recent Operations goes further back. Empty Trash, replacing a file and other changes that can't be undone ask you to approve a plan first, and so does any large change.
@@ -89,4 +95,5 @@ Settings has panes for General, Appearance, Keyboard, AI Keys, AI Presets, Plugi
 
 - [The AI panel](ai-panel.md)
 - [Markdown notes](markdown-notes.md)
+- [Servers](servers.md)
 - [Keyboard shortcuts](keyboard-shortcuts.md)

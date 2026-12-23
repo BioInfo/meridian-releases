@@ -1,8 +1,10 @@
 # Markdown notes
 
-[README](../README.md) · [Getting started](getting-started.md) · [Keyboard shortcuts](keyboard-shortcuts.md) · [AI panel](ai-panel.md) · **Markdown notes** · [FAQ](faq.md)
+[README](../README.md) · [Getting started](getting-started.md) · [Keyboard shortcuts](keyboard-shortcuts.md) · [AI panel](ai-panel.md) · **Markdown notes** · [Servers](servers.md) · [FAQ](faq.md)
 
-Meridian opens Markdown files as notes. You read them rendered, edit the text, and link them to each other, in any folder on your disk. An Obsidian vault works like any other folder, and the files stay plain Markdown.
+Meridian opens Markdown files as notes. You read them rendered, edit the text, and link them to each other, in any folder on your disk. An Obsidian vault works like any other folder, and the files stay plain Markdown. Files your vault excludes in Obsidian stay out of links and search here too.
+
+Option-Command-O opens a note by its name or one of its aliases.
 
 ## Read and edit
 
@@ -10,10 +12,18 @@ Select a note and it renders in the preview. Switch between Read and Edit at the
 
 In Edit, Meridian checks spelling and grammar as you type. The word count, character count and reading time show beside Save. Select some text and the counts switch to the selection.
 
+Command-B is bold, Command-I is italic, Command-K makes a link and Command-E marks code. Return carries on a list or a task list, and Tab indents it.
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../media/stills/markdown-edit-dark.png">
   <img alt="A note in Edit mode with the word count beside Save" src="../media/stills/markdown-edit-light.png">
 </picture>
+
+## Properties
+
+If a note starts with frontmatter, it shows as a Properties block above the preview: text, lists, numbers, checkboxes and dates. Click a value to change it. Each edit is one step you can undo, and only the lines for that property change. If Meridian can't read the YAML, it shows it as it is and doesn't touch it.
+
+Properties can hold links, like `up: "[[Hub]]"`. They show up as backlinks, and renaming the note fixes them too.
 
 ## What the preview shows
 
@@ -44,9 +54,13 @@ Option-Command-L shows the note's links in the Inspector: what it links to, and 
   <img alt="Links for a note: outgoing links, backlinks and an unlinked mention" src="../media/stills/crop-backlinks-light.png" width="560">
 </picture>
 
+## Related notes
+
+Under Related, the same tab lists up to 8 notes about the same thing as this one, even if nothing links them yet. Link adds the link for you. The matching runs on your Mac.
+
 ## Rename without breaking links
 
-Rename or move a note and Meridian updates the links that point to it in your other notes. Command-Z puts back the name and the links together. A change that would rewrite links in a lot of notes waits for you to approve a plan.
+Rename or move a note and Meridian updates the links that point to it in your other notes. When two notes share a name, Meridian picks one the way Obsidian does. Command-Z puts back the name and the links together. A change that would rewrite links in a lot of notes waits for you to approve a plan.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../media/stills/rename-fixes-links-dark.png">

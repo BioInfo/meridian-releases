@@ -1,6 +1,6 @@
 # FAQ
 
-[README](../README.md) · [Getting started](getting-started.md) · [Keyboard shortcuts](keyboard-shortcuts.md) · [AI panel](ai-panel.md) · [Markdown notes](markdown-notes.md) · **FAQ**
+[README](../README.md) · [Getting started](getting-started.md) · [Keyboard shortcuts](keyboard-shortcuts.md) · [AI panel](ai-panel.md) · [Markdown notes](markdown-notes.md) · [Servers](servers.md) · **FAQ**
 
 ## Is it free?
 
@@ -46,7 +46,7 @@ Partly. The defaults follow Explorer where macOS allows it: F2 renames, Delete t
 
 ## Does it work with iCloud Drive, Dropbox, Google Drive and network shares?
 
-Cloud folders that show up on your Mac open like any other folder. For files that live only in the cloud, Download Now and Remove Download are in the Commands menu and the context menu, and View > Columns can add a status column. Connect to Server (Shift-Command-K) takes smb://, nfs://, WebDAV (http:// or https://) and read-only ftp:// addresses, and the sidebar's Network section lists file servers nearby. It also connects to S3 buckets, and to SFTP servers for browsing and copying files to your Mac.
+Cloud folders that show up on your Mac open like any other folder. For files that live only in the cloud, Download Now and Remove Download are in the Commands menu and the context menu, and View > Columns can add a status column. Connect to Server (Shift-Command-K) takes smb://, nfs://, WebDAV (http:// or https://) and read-only ftp:// addresses, and the sidebar's Network section lists file servers nearby. It also connects to S3 buckets, and to SFTP servers for browsing and copying files to your Mac. More in [Servers](servers.md).
 
 ## Will it change my Obsidian notes?
 

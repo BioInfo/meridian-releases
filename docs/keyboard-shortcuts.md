@@ -14,6 +14,7 @@ These are the keys Meridian ships with. You can change any of them in Settings >
 | ⌘\ | Split view on or off |
 | ⇧⌘A | Ask AI about the selection |
 | ⇧⌘G | Go to a folder by name |
+| ⌥⌘O | Open a note or a recent file by name |
 | ⌘L | Type a path |
 
 ## Files
@@ -50,6 +51,8 @@ These are the keys Meridian ships with. You can change any of them in Settings >
 | ⌘L or ⌥D | Edit the path |
 | ⌥⌘R | Show in enclosing folder |
 | ⇧⌘K | Connect to server |
+| ⇧⌘H / ⇧⌘D / ⇧⌘O | Home / Desktop / Documents |
+| ⇧⌘U / ⇧⌘C / ⇧⌘I | Utilities / Computer / iCloud Drive |
 | ⌃⌘T | Add to sidebar |
 
 ## Views
@@ -66,6 +69,7 @@ These are the keys Meridian ships with. You can change any of them in Settings >
 | ⌥⌘P | Path bar on or off |
 | ⌘/ | Status bar on or off |
 | ⌃⌘I | Focus the Inspector |
+| ⌃` | Show or hide the terminal |
 
 ## Tabs, windows and panes
 
@@ -110,6 +114,9 @@ These are the keys Meridian ships with. You can change any of them in Settings >
 | ⌘S | Save the note you're editing |
 | ⌥⌘L | Show links and backlinks |
 | ⌥⌘T | Open today's note |
+| ⌥⌘O | Open a note by name or alias |
+| ⌘B / ⌘I | Bold / italic, in the editor |
+| ⌘K / ⌘E | Link / code, in the editor |
 
 ## Drop Shelf
 

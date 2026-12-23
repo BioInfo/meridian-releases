@@ -175,6 +175,7 @@ You can also [open an issue](https://github.com/BioInfo/meridian-releases/issues
 - [Keyboard shortcuts](docs/keyboard-shortcuts.md)
 - [The AI panel](docs/ai-panel.md)
 - [Markdown notes](docs/markdown-notes.md)
+- [Servers](docs/servers.md)
 - [FAQ](docs/faq.md)
 
 The same help, with Try it buttons, is in the app under Help.
