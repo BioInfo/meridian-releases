@@ -12,13 +12,13 @@ macOS 27 or later on Apple silicon. The on-device AI model also needs Apple Inte
 
 ## Can it replace Finder?
 
-Mostly. Turn on Use Meridian as the default file manager in Settings > General, and folders other apps open, `open .` in Terminal and Show in Finder from many apps go to Meridian. Finder still handles the Desktop, its own Dock icon, the Open and Save panels and anything macOS won't hand over. The same pane has a key that brings Meridian forward from any app.
+Partly. Turn on Use Meridian as the default file manager in Settings > General, and Show in Finder from many apps goes to Meridian. Folders other apps open and `open .` in Terminal go there too where macOS allows it. Finder still handles the Desktop, its own Dock icon, the Open and Save panels and anything macOS won't hand over. The same pane has a key that brings Meridian forward from any app.
 
 ## Can I undo mistakes?
 
 Move to Trash puts files in the Trash. Deleting for good (Delete Immediately, Empty Trash, or trashing on a disk with no Trash) and replacing a file can't be undone, so each waits for you to approve a plan. Other copies, moves, renames and trashes go through one undo system, so Command-Z puts things back, and so does the Undo button on the toast after each change. By default, changes the AI wants to make wait for your approval, and the AI moving files to the Trash always asks.
 
-Meridian is a beta. Keep backups of anything you care about, the same as with any app that changes files.
+Keep backups of anything you care about, the same as with any app that changes files.
 
 ## Do I need Full Disk Access?
 
@@ -46,7 +46,7 @@ Partly. The defaults follow Explorer where macOS allows it: F2 renames, Delete t
 
 ## Does it work with iCloud Drive, Dropbox, Google Drive and network shares?
 
-Cloud folders that show up on your Mac open like any other folder. For files that live only in the cloud, Download Now and Remove Download are in the Commands menu and the context menu, and View > Columns can add a status column. Connect to Server (Shift-Command-K) takes smb://, nfs://, WebDAV (http:// or https://) and read-only ftp:// addresses, and the sidebar's Network section lists file servers nearby. SFTP and S3 aren't supported yet.
+Cloud folders that show up on your Mac open like any other folder. For files that live only in the cloud, Download Now and Remove Download are in the Commands menu and the context menu, and View > Columns can add a status column. Connect to Server (Shift-Command-K) takes smb://, nfs://, WebDAV (http:// or https://) and read-only ftp:// addresses, and the sidebar's Network section lists file servers nearby. It also connects to S3 buckets, and to SFTP servers for browsing and copying files to your Mac.
 
 ## Will it change my Obsidian notes?
 

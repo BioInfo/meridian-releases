@@ -4,7 +4,7 @@
 
 Meridian is a file manager for the Mac with tabs, two panes, and list, icon, column and gallery views. It opens Markdown files as notes with wikilinks and backlinks, so an Obsidian vault is just another folder. It has an AI panel that works with your own key or Apple's on-device model, and by default it asks before it changes your files. Copies, moves, renames and trashes can be undone, and Meridian asks first before it deletes or replaces anything for good.
 
-It's free and in public beta. Website and a one-minute video: [meridianfiles.app](https://meridianfiles.app).
+It's free. Website and a one-minute video: [meridianfiles.app](https://meridianfiles.app).
 
 <p align="center">
   <a href="https://github.com/BioInfo/meridian-releases/releases/latest"><b>Download Meridian</b></a>
@@ -120,7 +120,7 @@ The replies in these pictures are examples from a scripted demo run.
 
 ### 7. Undo
 
-Copies, moves, renames and trashes go through one undo system, yours and the AI's. Command-Z takes back the last change and Shift-Command-Z does it again. Edit > Recent Operations lists earlier ones, and you can undo any of them. A few things can't be undone: Empty Trash and Delete Immediately, replacing a file that's already there, trashing on a disk that has no Trash, and saving over a very large file. Meridian shows you a plan and waits for your approval before each of those. Meridian is a beta, so keep backups.
+Copies, moves, renames and trashes go through one undo system, yours and the AI's. Command-Z takes back the last change and Shift-Command-Z does it again. Edit > Recent Operations lists earlier ones, and you can undo any of them. A few things can't be undone: Empty Trash and Delete Immediately, replacing a file that's already there, trashing on a disk that has no Trash, and saving over a very large file. Meridian shows you a plan and waits for your approval before each of those. Undo isn't a backup, so keep backups.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="media/stills/copy-undo-toast-dark.png">
@@ -145,7 +145,7 @@ Command-F searches names in this folder and everything under it, and Shift-Comma
 
 ### Also in the box
 
-Finder tags, iCloud Drive and other cloud folders, network shares (SMB, NFS, WebDAV and read-only FTP), a Drop Shelf for gathering files, folder compare and sync, themes, and a Commander key preset if your hands know Total Commander. You can also make Meridian your default file manager. SFTP and S3 aren't supported yet.
+Finder tags, iCloud Drive and other cloud folders, network shares (SMB, NFS, WebDAV and read-only FTP), a Drop Shelf for gathering files, folder compare and sync, themes, and a Commander key preset if your hands know Total Commander. You can also have many apps' Show in Finder open Meridian. It also connects to S3 buckets, and to SFTP servers for browsing and copying files to your Mac.
 
 ## Requirements
 

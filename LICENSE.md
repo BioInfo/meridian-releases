@@ -1,6 +1,6 @@
 # Meridian License
 
-Effective date: 2026-12-01, version 1. This version covers Meridian 0.9.4 and later releases until a newer version replaces it.
+Effective date: 2026-12-22, version 2. This version covers Meridian 1.0 and later releases until a newer version replaces it.
 
 Copyright © 2026 J&S Group, LLC. All rights reserved.
 
@@ -23,9 +23,9 @@ You may not:
 
 Meridian's source code isn't public. This license gives you no rights to it.
 
-## 3. Beta software
+## 3. What to expect from the software
 
-Meridian is a beta. It may have bugs, change without notice, or lose or damage files. We may change, stop updating or withdraw Meridian or any feature at any time, and we don't promise support or fixes. Don't rely on Meridian where a failure could cause injury or serious loss. Keep backups of anything you open with it. You're responsible for your own backups.
+Meridian may have bugs, change without notice, or lose or damage files. We may change, stop updating or withdraw Meridian or any feature at any time, and we don't promise support or fixes. Don't rely on Meridian where a failure could cause injury or serious loss. Keep backups of anything you open with it. You're responsible for your own backups.
 
 ## 4. File changes and undo
 
@@ -71,7 +71,7 @@ Some places don't allow some of these exclusions or limits. Where that's the cas
 
 ## 9. Ending this license
 
-This license lasts until it ends. You can end it any time by deleting Meridian. It ends on its own if you seriously break its terms. When it ends, stop using Meridian and delete it. The sections on beta software, file changes, AI features, no warranty, limit of liability, governing law and general terms still apply after it ends.
+This license lasts until it ends. You can end it any time by deleting Meridian. It ends on its own if you seriously break its terms. When it ends, stop using Meridian and delete it. The sections on what to expect from the software, file changes, AI features, no warranty, limit of liability, governing law and general terms still apply after it ends.
 
 ## 10. Changes
 

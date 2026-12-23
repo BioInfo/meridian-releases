@@ -83,7 +83,7 @@ Settings has panes for General, Appearance, Keyboard, AI Keys, AI Presets, Plugi
 
 - **Themes:** System, Graphite, Ocean, Forest, Sand, High Contrast and Compact, with your own accent color if you like.
 - **Keys:** change any key in Settings > Keyboard. The Commander preset gives you Total Commander's F-keys.
-- **Default file manager:** Settings > General can make Meridian open folders that other apps, `open .` in Terminal and Show in Finder send. Finder still handles the Desktop, its Dock icon and the Open and Save panels.
+- **Default file manager:** Settings > General can send Show in Finder to Meridian, and folders other apps open where macOS allows it. Finder still handles the Desktop, its Dock icon and the Open and Save panels.
 
 ## Next
 
